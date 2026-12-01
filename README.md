@@ -59,9 +59,9 @@
 | **Jul 2025 – Present** | **IT Manager (Infrastructure, Systems & Digital Operations)** | **Enter and Post LLC** *(Karachi)* | Sole IT authority; engineered **Accounting OCR Pipeline** (85% faster QuickBooks entry); Google Workspace, Symantec SEPM, SPF/DKIM/DMARC, Mega Cloud + EaseUS hybrid backups, AI lead scrapers & AEO/GEO |
 | **Mar 2024 – Jun 2025** | **Assistant Manager – IT, Web Development & Marketing** | **Enter and Post LLC** *(Karachi)* | Office LAN engineering; deployed & maintained production websites with DNS/SSL/CDN; first-page Google SEO content & GoHighLevel CRM automation |
 | **Dec 2021 – Mar 2024** | **Senior IT Executive** | **Universal BrushWares** *(Karachi)* | Cisco production/office network stack; Odoo ERP (`Inventory`, `Sales`, `Purchase`, `Manufacturing`); PostgreSQL + Metabase BI dashboards; Asterisk PABX & Hikvision IP surveillance; 30-day Odoo snapshots & Shopify B2C sync |
-| **Aug 2021 – Dec 2021** | **Resident Engineer (Deputed to Soneri Bank)** | **BCI Pvt Ltd** *(Karachi)* | Tier-1/2 banking systems support under strict SLA deadlines; Active Directory domain joins, branch network troubleshooting & regulatory audit logging |
+| **Aug 2021 – Dec 2021** | **IT Support Engineer (Deputed to Soneri Bank)** | **BCI Pvt Ltd** *(Karachi)* | Tier-1/2 banking systems support under strict SLA deadlines; Active Directory domain joins, branch network troubleshooting & regulatory audit logging |
 | **Feb 2021 – Aug 2021** | **IT Support Engineer** | **Efrotech Services** *(Karachi)* | Monitored network racks, switches, Active Directory, DNS, DHCP, firewalls, file servers & MDaemon mail server; hardware procurement |
-| **Aug 2018 – Jan 2021** | **IT Support Specialist (Deputed to Standard Chartered Bank)** | **Inbox Business Technologies** *(Karachi)* | Enterprise workstation hardening to Standard Chartered global security baselines; Avaya IP phones & banking apps; Karachi-wide ATM field IT operations |
+| **Aug 2018 – Jan 2021** | **Resident Engineer (Deputed to Standard Chartered Bank)** | **Inbox Business Technologies** *(Karachi)* | Enterprise workstation hardening to Standard Chartered global security baselines; Avaya IP phones & banking apps; Karachi-wide ATM field IT operations |
 
 ---
 
