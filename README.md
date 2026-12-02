@@ -44,7 +44,8 @@
 ### `02.` Awards & Key Achievements
 
 - **OCR-to-Excel Automation for Accounting Team (`Statement Ops`)**: Engineered and deployed an in-house Python OCR extraction and mathematical verification engine converting multi-page scanned PDF bank statements and invoices into QuickBooks-ready Excel (`.xlsx`) & CSV workbooks—cutting monthly accounting data-entry time by **85%** and eliminating manual transcription errors.
-- **Automated AI Lead Scraper for Sales Team**: Built custom agentic AI lead-scraping and enrichment pipelines (`Claude Code`, `Antigravity`, `ChatGPT`) that automatically discover, clean, and pipe qualified B2B prospect datasets directly into **Mailchimp** and **GoHighLevel CRM** funnels.
+- **Automated AI Lead Scraper for Sales Team**: Built custom agentic AI lead-scraping pipelines (`Claude Code`, `Antigravity`, `ChatGPT`) to find and extract fresh B2B leads for the sales team to contact via outbound phone calls and **Mailchimp** email campaigns.
+- **GoHighLevel CRM & Meta Ads Integration**: Integrated **GoHighLevel CRM** directly with **Meta Ads** so new inbound leads automatically update the live dashboard and trigger automated email and SMS outreach.
 - **SEO, AEO & GEO Implementation for Organic Leads**: Executed end-to-end **On-Page SEO**, **Technical SEO**, and **Answer / Generative Engine Optimization (`AEO/GEO`)** across **8+ live production websites** to rank on Google and inside major LLM models (`ChatGPT`, `Claude`, `Gemini`, `Perplexity`), generating consistent organic inbound leads.
 - **Fast-Track Promotion to Sole IT Manager**: Promoted within 15 months at **Enter and Post LLC** from Assistant Manager to sole IT Manager overseeing infrastructure, security, and cross-functional automation strategy.
 
@@ -66,7 +67,7 @@
 | Period | Role | Organization | Operational Scope |
 | :--- | :--- | :--- | :--- |
 | **Jul 2025 – Present** | **IT Manager (Infrastructure, Systems & Digital Operations)** | **Enter and Post LLC** *(Karachi)* | Sole IT authority; IT procurement, Google Workspace, Symantec SEPM, SPF/DKIM/DMARC, Mega Cloud + EaseUS hybrid backups, and cross-functional AI/SEO engineering |
-| **Mar 2024 – Jun 2025** | **Assistant Manager – IT, Web Development & Marketing** | **Enter and Post LLC** *(Karachi)* | Office LAN & workstation support; built & maintain **8+ live production websites** (DNS/SSL/CDN); technical content strategy & GoHighLevel CRM automation |
+| **Mar 2024 – Jun 2025** | **Assistant Manager – IT, Web Development & Marketing** | **Enter and Post LLC** *(Karachi)* | Office LAN & workstation support; built & maintain **8+ live production websites** (DNS/SSL/CDN); technical content strategy & Meta-integrated **GoHighLevel CRM** (live lead dashboard + automated email/SMS outreach) |
 | **Dec 2021 – Mar 2024** | **Senior IT Executive** | **Universal BrushWares** *(Karachi)* | Cisco production/office network stack; Odoo ERP (`Inventory`, `Sales`, `Purchase`, `Manufacturing`); PostgreSQL + Metabase BI dashboards; Asterisk PABX & Hikvision IP CCTV; 30-day Odoo snapshots & Shopify sync |
 | **Aug 2021 – Dec 2021** | **IT Support Engineer (Deputed to Soneri Bank)** | **BCI Pvt Ltd** *(Karachi)* | Tier-1/2 banking systems support under strict SLA deadlines; Active Directory domain joins, branch network troubleshooting & regulatory audit compliance |
 | **Feb 2021 – Aug 2021** | **IT Support Engineer** | **Efrotech Services** *(Karachi)* | Monitored network racks, switches, Active Directory, DNS, DHCP, firewalls, file servers & MDaemon mail server; hardware procurement |
