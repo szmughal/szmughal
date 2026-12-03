@@ -83,11 +83,10 @@
 | `02` | **TNT Commercial Services 615** | [tntcommercialservices615.com](https://tntcommercialservices615.com) | Website · On-Page SEO · Off-Page SEO · Social Media |
 | `03` | **Janglee Painting LLC** | [jangleepainting.com](https://jangleepainting.com) | Website · On-Page SEO · Off-Page SEO · Social Media |
 | `04` | **Natural Wonder Trees** | [naturalwondertrees.com](https://naturalwondertrees.com) | Website · On-Page SEO · Social Media Content |
-| `05` | **Acewall Scholars** | [acewallscholars.org](https://acewallscholars.org) | Off-Page SEO · Social Media Content |
-| `06` | **Duncan Brooke Accounting** | [duncanbrooke.co.za](https://duncanbrooke.co.za) | Website · On-Page SEO |
-| `07` | **Piano Keys** | [pianokeys.org](https://pianokeys.org) | Website · On-Page SEO · Technical SEO |
-| `08` | **Best Valuation (SECP & PBA)** | [bestvaluation.vercel.app](https://bestvaluation.vercel.app) | Next.js Web App · Valuation Certificate Engine |
-| `09` | **GrowMore KSE-100 Terminal** | [growmore-ruddy.vercel.app](https://growmore-ruddy.vercel.app) | Institutional Stock Market Intelligence Terminal |
+| `05` | **Duncan Brooke Accounting** | [duncanbrooke.co.za](https://duncanbrooke.co.za) | Website · On-Page SEO |
+| `06` | **Piano Keys** | [pianokeys.org](https://pianokeys.org) | Website · On-Page SEO · Technical SEO |
+| `07` | **Best Valuation (SECP & PBA)** | [bestvaluation.vercel.app](https://bestvaluation.vercel.app) | Next.js Web App · Valuation Certificate Engine |
+| `08` | **GrowMore KSE-100 Terminal** | [growmore-ruddy.vercel.app](https://growmore-ruddy.vercel.app) | Institutional Stock Market Intelligence Terminal |
 
 ---
 
